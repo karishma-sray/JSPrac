@@ -1,4 +1,5 @@
 //Higher order array methods: map() filter() reduce()
+//here only map() is explained
 //used for array to save time and make code more readable
 //change each items
 //logic will be applicable to each item in the array
